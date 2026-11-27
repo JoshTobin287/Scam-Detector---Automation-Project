@@ -1,5 +1,6 @@
 # Scam-Detector---Automation-Project
 Project for Automation Secuirty Practice subject
+
 Project Group: 
 Josh Tobin
 Sean Maher
